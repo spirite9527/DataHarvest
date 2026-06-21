@@ -1,0 +1,13 @@
+target/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.DS_Store
+
+# Local secrets
+application-local.yml
+.env
+*.log
+docker-compose.override.yml

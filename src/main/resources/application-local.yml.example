@@ -1,0 +1,12 @@
+# Copy to application-local.yml or export as env vars — do NOT commit secrets
+
+spring:
+  datasource:
+    password: your_mysql_password
+  data:
+    redis:
+      password: your_redis_password
+
+dataharvest:
+  tushare:
+    token: your_tushare_pro_token
